@@ -385,37 +385,55 @@ Q22:- Write a C program to calculate the grade of a student based on marks using
 <img width="1917" height="1198" alt="Q22" src="https://github.com/user-attachments/assets/f0e55c1e-1fa8-47d1-95fa-7f0c3e474dba" />
 
 Q23:- Write a C program to create a simple calculator using switch-case for addition, subtraction, multiplication and division.
+<img width="1917" height="1198" alt="Q 23" src="https://github.com/user-attachments/assets/0b4b2f4c-51a2-4856-b6fe-7f7e50bf3c7f" />
 
 Q24:- Write a C program to print numbers from 1 to 50 using a loop, but skip the multiples of 5 using the continue statement.
+<img width="1917" height="1197" alt="Q 24" src="https://github.com/user-attachments/assets/f2ff8634-6b3c-4fd3-9275-31d3440bc315" />
 
 Q25:- Write a C program to print numbers from 1 to 100 and stop the loop when the number reaches 50 using the break statement.
+<img width="1917" height="1138" alt="Q 25" src="https://github.com/user-attachments/assets/ec1a96ec-ae74-40bc-9b96-63c7881447b2" />
 
 Q26:- Write a C program to find the largest and smallest elements in a one-dimensional array.
+<img width="1917" height="1198" alt="Q 26" src="https://github.com/user-attachments/assets/3e10a9a0-09da-4f2f-b897-042f80e9c2b3" />
 
 Q27:- Write a C program to find the length of a string and copy one string into another using standard string functions.
+<img width="1915" height="1137" alt="Q 27" src="https://github.com/user-attachments/assets/4e1dba54-3b49-4faa-9489-14391ba67369" />
 
 Q28:- Write a C program to concatenate two strings and compare two strings using standard string library functions.
+<img width="1917" height="1198" alt="Q 28" src="https://github.com/user-attachments/assets/3c17ca22-07da-48b8-a164-bc62bf0a4275" />
 
 Q29:- Write a C program to print the following pattern using nested loops.
+<img width="1913" height="1193" alt="Q 29" src="https://github.com/user-attachments/assets/ef1a169e-d405-49e2-8dfe-3b7b5a351eb9" />
 
 Q30:- Write a C program to print the following pattern using nested loops.
+<img width="1917" height="1197" alt="Q 30" src="https://github.com/user-attachments/assets/0fd1ff58-9a99-4d9b-9fe6-39fe63aee125" />
 
 Q31:- Write a C program to print the following pattern using nested loops.
+<img width="1917" height="1198" alt="Q 31" src="https://github.com/user-attachments/assets/8041647f-fb33-40f2-acfc-03f73b6a8a37" />
 
 Q32:- Write a C program to add two matrices using two-dimensional arrays.
+<img width="1917" height="1198" alt="Q 32" src="https://github.com/user-attachments/assets/839f1f6e-cf08-4561-8fad-c94c1220c14d" />
 
 Q33:- Write a C program using a function with arguments and a return value to calculate the sum of two numbers.
+<img width="1917" height="1198" alt="Q 33" src="https://github.com/user-attachments/assets/0ab3dd4d-c545-4cb8-b4f3-0411ca5a483d" />
 
 Q34:- Write a C program to demonstrate call by value and call by reference by swapping two numbers.
+<img width="1917" height="1198" alt="Q 34" src="https://github.com/user-attachments/assets/0c3664ea-0ee6-48a9-8335-c5c52b1a2136" />
 
 Q35:- Write a C program to find the factorial of a number using recursion.
+<img width="1910" height="1198" alt="Q 35" src="https://github.com/user-attachments/assets/080d4747-cee0-4e72-bf12-f1a73451728c" />
 
 Q36:- Write a C program to demonstrate the use of the exit() function with a suitable condition.
+<img width="1917" height="1198" alt="Q 36" src="https://github.com/user-attachments/assets/366a2273-18c4-4074-b659-27ea6b6de5fd" />
 
 Q37:- Write a C program to swap two numbers using pointers and display their values before and after swapping.
+<img width="1917" height="1198" alt="Q 37" src="https://github.com/user-attachments/assets/5814539c-8f73-4d39-99a7-54caf6a1c47c" />
 
 Q38:- Write a C program using a structure to store and display the details of a student, including name, roll number and marks.
+<img width="1915" height="1198" alt="Q 38" src="https://github.com/user-attachments/assets/f5a27b41-1942-4435-b6c5-5a05cc2a76c9" />
 
 Q39:- Write a C program using an array of structures to store the details of 5 employees and display the details of an employee based on a given condition.
+<img width="1917" height="1198" alt="Q39" src="https://github.com/user-attachments/assets/afebfc92-d53e-4cd8-8207-31ff40de03d2" />
 
 Q40:- Write a C program to demonstrate the use of a union and display its members.
+<img width="1917" height="1198" alt="Q 40" src="https://github.com/user-attachments/assets/983eba47-e6bb-43e3-a6e8-04e014580f5c" />
