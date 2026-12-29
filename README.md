@@ -323,7 +323,7 @@ int main() {
 }
 
 # Assignment I – Section A
-
+(#assignment-i-section-a)
 Q1:- Write a program to add two numbers that accept numbers from the user console
 <img width="1901" height="1198" alt="Q1" src="https://github.com/user-attachments/assets/d2f0ff74-8043-4b07-9879-ad5972fd2667" />
 
