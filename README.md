@@ -1,3 +1,10 @@
+
+<h2>📚 TABLE OF CONTENTS</h2>
+
+<ul>
+  <li><a href="#assignment-1">Assignment 1</a></li>
+  <li><a href="#assignment-2">Assignment 2</a></li>
+</ul>
 TABLE OF CONTENTS
 
 1. "Assignment 1" (#assignment-1)
