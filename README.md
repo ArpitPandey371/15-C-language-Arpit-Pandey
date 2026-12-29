@@ -1,7 +1,7 @@
-## 📚 TABLE OF CONTENTS
+TABLE OF CONTENTS
 
-- [Assignment I – Section A](#assignment-i-section-a)
-- [Assignment II – Section A](#assignment-ii-section-a)💻 C Programming Lab – DAVV IIPS
+1. "Assignment 1" (#assignment-1)
+2. "Assignment 2" (#assignment-2)
 
 int main() {
     printf("Name: Arpit Pandey\n");
