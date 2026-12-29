@@ -5,10 +5,6 @@
   <li><a href="#assignment-1">Assignment 1</a></li>
   <li><a href="#assignment-2">Assignment 2</a></li>
 </ul>
-TABLE OF CONTENTS
-
-1. "Assignment 1" (#assignment-1)
-2. "Assignment 2" (#assignment-2)
 
 int main() {
     printf("Name: Arpit Pandey\n");
@@ -327,7 +323,9 @@ int main() {
     return 0;
 }
 
-## Assignment 1
+
+<h1 id="assignment-1">Assignment 1</h1>
+
 
 Q1:- Write a program to add two numbers that accept numbers from the user console
 <img width="1901" height="1198" alt="Q1" src="https://github.com/user-attachments/assets/d2f0ff74-8043-4b07-9879-ad5972fd2667" />
@@ -389,7 +387,9 @@ Q19: - Write a C Program to check whether a number is palindrome or not
 Q20:- Write a C Program to check given number is an Armstrong or not 
 <img width="1917" height="1198" alt="Q20" src="https://github.com/user-attachments/assets/3e6d2c28-065b-40b4-818d-29a2b436fa3f" />
 
-## Assignment 2
+
+<h1 id="assignment-2">Assignment 2</h1>
+
 
 Q21:- Write a C program to check whether a given number is prime or not.
 <img width="1917" height="1198" alt="Q21" src="https://github.com/user-attachments/assets/d9ac1b41-94f5-4383-bd86-50034cd4819b" />
