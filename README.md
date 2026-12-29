@@ -1,4 +1,222 @@
-Print Name,Age,College
+💻 C Programming Lab – DAVV IIPS
+
+📚 TABLE OF CONTENTS
+
+🟢 Assignment I (Section A)
+
+1. "Q1 – Add Two Numbers" (#a1-q1)
+2. "Q2 – ASCII Values of Characters" (#a1-q2)
+3. "Q3 – Display Salary and Age" (#a1-q3)
+4. "Q4 – Size of Data Types" (#a1-q4)
+5. "Q5 – Positive, Negative or Zero" (#a1-q5)
+6. "Q6 – Quotient and Remainder" (#a1-q6)
+7. "Q7 – Even or Odd Using Ternary Operator" (#a1-q7)
+8. "Q8 – Largest Number Among Three Numbers" (#a1-q8)
+9. "Q9 – Fahrenheit to Celsius" (#a1-q9)
+10. "Q10 – Area and Perimeter of Rectangle" (#a1-q10)
+11. "Q11 – Check Whether Character Is an Alphabet" (#a1-q11)
+12. "Q12 – Swap Without Third Variable" (#a1-q12)
+13. "Q13 – Swap Using Third Variable" (#a1-q13)
+14. "Q14 – Factorial of Given Number" (#a1-q14)
+15. "Q15 – Fibonacci Series" (#a1-q15)
+16. "Q16 – GCD of Two Numbers" (#a1-q16)
+17. "Q17 – LCM of Two Numbers" (#a1-q17)
+18. "Q18 – Sum of Natural Numbers" (#a1-q18)
+19. "Q19 – Palindrome Number" (#a1-q19)
+20. "Q20 – Armstrong Number" (#a1-q20)
+
+---
+
+🔵 Assignment II (Section A)
+
+1. "Q1 – Check Whether a Given Number Is Prime or Not" (#a2-q1)
+2. "Q2 – Calculate Grade Using If-Else-If Statements" (#a2-q2)
+3. "Q3 – Simple Calculator Using Switch-Case" (#a2-q3)
+4. "Q4 – Continue Statement" (#a2-q4)
+5. "Q5 – Break Statement" (#a2-q5)
+6. "Q6 – Largest and Smallest Elements in One-Dimensional Array" (#a2-q6)
+7. "Q7 – Length and Copy of a String" (#a2-q7)
+8. "Q8 – Concatenate and Compare Two Strings" (#a2-q8)
+9. "Q9 – Pattern Using Nested Loops" (#a2-q9)
+10. "Q10 – Pattern Using Nested Loops" (#a2-q10)
+11. "Q11 – Pattern Using Nested Loops" (#a2-q11)
+12. "Q12 – Add Two Matrices" (#a2-q12)
+13. "Q13 – Function with Arguments and Return Value" (#a2-q13)
+14. "Q14 – Call by Value and Call by Reference" (#a2-q14)
+15. "Q15 – Factorial Using Recursion" (#a2-q15)
+16. "Q16 – Use of exit() Function" (#a2-q16)
+17. "Q17 – Swap Two Numbers Using Pointers" (#a2-q17)
+18. "Q18 – Student Details Using Structure" (#a2-q18)
+19. "Q19 – Array of Structures for Employee Details" (#a2-q19)
+20. "Q20 – Demonstrate the Use of Union" (#a2-q20)
+
+---
+
+🟢 ASSIGNMENT I – SECTION A
+
+A1-Q1
+
+Write a program to add two numbers that accept numbers from the user console.
+
+A1-Q2
+
+Write a program that prints the ASCII values of the characters 'H' and 'f'.
+
+A1-Q3
+
+Write a C program that accepts the salary and age from the user and displays the same on the screen as output.
+
+A1-Q4
+
+Write a C program to find the size of int, float, double and char.
+
+A1-Q5
+
+Write a program to check whether a number is positive or negative or zero.
+
+A1-Q6
+
+Write a C program to compute quotient and remainder.
+
+A1-Q7
+
+Write a C program to check whether a number is even or odd using ternary operator.
+
+A1-Q8
+
+Write a C program to find the largest number among three numbers.
+
+A1-Q9
+
+Write a C program to calculate Fahrenheit to Celsius.
+
+A1-Q10
+
+Write a C program to calculate area and perimeter of rectangle.
+
+A1-Q11
+
+Write a C program to check whether a character is an alphabet or not.
+
+A1-Q12
+
+Write a C program to swap two numbers without using third variable.
+
+A1-Q13
+
+Write a C program to swap two numbers with using third variable.
+
+A1-Q14
+
+Write a C program to find factorial of given number.
+
+A1-Q15
+
+Write a C program to display Fibonacci series.
+
+A1-Q16
+
+Write a C program to find the GCD (Greatest Common Divisor) of two numbers.
+
+A1-Q17
+
+Write a C program to find the LCM (Least Common Multiple) of two numbers.
+
+A1-Q18
+
+Write a C program to calculate sum of natural numbers.
+
+A1-Q19
+
+Write a C program to check whether a number is a palindrome or not.
+
+A1-Q20
+
+Write a C program to check given number is an Armstrong or not.
+
+---
+
+🔵 ASSIGNMENT II – SECTION A
+
+A2-Q1
+
+Write a C program to check whether a given number is prime or not.
+
+A2-Q2
+
+Write a C program to calculate the grade of a student based on marks using if-else-if statements.
+
+A2-Q3
+
+Write a C program to create a simple calculator using switch-case for addition, subtraction, multiplication and division.
+
+A2-Q4
+
+Write a C program to print numbers from 1 to 50 using a loop, but skip the multiples of 5 using the continue statement.
+
+A2-Q5
+
+Write a C program to print numbers from 1 to 100 and stop the loop when the number reaches 50 using the break statement.
+
+A2-Q6
+
+Write a C program to find the largest and smallest elements in a one-dimensional array.
+
+A2-Q7
+
+Write a C program to find the length of a string and copy one string into another using standard string functions.
+
+A2-Q8
+
+Write a C program to concatenate two strings and compare two strings using standard string library functions.
+
+A2-Q9
+
+Write a C program to print the following pattern using nested loops:
+
+A2-Q10
+
+Write a C program to print the following pattern using nested loops:
+
+A2-Q11
+
+Write a C program to print the following pattern using nested loops:
+
+A2-Q12
+
+Write a C program to add two matrices using two-dimensional arrays.
+
+A2-Q13
+
+Write a C program using a function with arguments and a return value to calculate the sum of two numbers.
+
+A2-Q14
+
+Write a C program to demonstrate call by value and call by reference by swapping two numbers.
+
+A2-Q15
+
+Write a C program to find the factorial of a number using recursion.
+
+A2-Q16
+
+Write a C program to demonstrate the use of the exit() function with a suitable condition.
+
+A2-Q17
+
+Write a C program to swap two numbers using pointers and display their values before and after swapping.
+
+A2-Q18
+
+Write a C program using a structure to store and display the details of a student, including name, roll number and marks.
+
+A2-Q19
+
+Write a C program using an array of structures to store the details of 5 employees and display the details of an employee based on a given condition.
+
+A2-Q20
+
+Write a C program to demonstrate the use of a union and display its members.Print Name,Age,College
 #include <stdio.h>
 
 int main() {
